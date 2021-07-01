@@ -1,3 +1,5 @@
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/CLI_front.png)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Getting started with development:
 * Download a git client (i.e. [Github Desktop](https://desktop.github.com/) or [Git Bash](https://git-scm.com/download/win))
 * Git client - as advice you should use Git Bash as git client. All commands are available on their page. 
