@@ -1,7 +1,18 @@
 # Welcome to the Smart Scan wiki!
 
 * The Smart Scan project is a research project lead by Fontys-engineering together with Fontys Paramedische School. 
-* The Smart Scan wiki consists of several pages to use the Smart Scan product. 
+* The Smart Scan wiki contains of several pages for the use of the Smart Scan product. 
+
+# General info
+For the Smart Scan project are several materials and tools being used. This stuff is needed to continue this project.
+* Fontys Mens en Techniek laptop bag (includes laptop, charger, mouse)
+* Ascension 3D TrakStar boxxes (x 2)
+* Ascension mid-range transmitter (x 1)
+* NDI sensors (6 working sensors, 2 damaged)
+* Two final gloves (one with 3d printed elastic ribs and one exoskeleton)
+* Wooden foot models and prothesis foot models (FP1, FP2, FW1, FW2, FW3, FW4 and FR1, contact: g.lent@fontys.nl) 
+* BNC cable with soldered button (AI purposes)
+* USB cable for Ascension box (x 1, two needed for daisy chain)
 
 # Project information Semester 7 2020-2021 - Position sensor focused (autumn 2020)
 ## Background info
