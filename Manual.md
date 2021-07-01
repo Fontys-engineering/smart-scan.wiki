@@ -1,6 +1,8 @@
 # How to set the device up.
 * The cable of the sensor should go trough the blocks on top of the glove. This is designed for good cable management. After that put the sensor in the press fit. This can be done before or after you pull on the glove.
-* The velcro strap with a 3d printed chip to it is for the reference sensor. Just put the sensor in the press fit and the velcro strap around the leg right under the knee.
+* The velcro strap with a 3d printed chip to it is for the reference sensor. Just put the sensor in the press fit and the velcro strap around the leg 
+right under the knee.
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/hardware.png)
 # How to start the software.
 * For the software it is required to use Visual Studio 2019 or Visual Studio Code 2019.
 * Once the environment is running it's necessary to setup a few settings before debugging, see page 'Development'. 
