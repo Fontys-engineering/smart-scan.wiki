@@ -1,6 +1,4 @@
 # How to set the device up.
-## Pictures
-
 * The cable of the sensor should go trough the blocks on top of the glove. This is designed for good cable management. After that put the sensor in the press fit. This can be done before or after you pull on the glove.
 * The velcro strap with a 3d printed chip to it is for the reference sensor. Just put the sensor in the press fit and the velcro strap around the leg right under the knee.
 # How to start the software.
@@ -13,3 +11,11 @@
 * Don't take the black 3d printed savers of the connectors from the sensors. These are designed to make sure the connectors don't break, since this is a very fragile part of the sensor.
 * Don't take the senor out of the press fit by pulling the cable. The cable is fragile as well and the press fit is strong, so it will break. Take the sensor out by lifting the part that sicks out up.
 * Be nice to the glove. It is manual sewed by other students, so it can take a while to repair it or you have a sewing kit.
+# Pictures
+## Procedure
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/procedureGlove1.jpeg)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/procedureGlove2.jpg)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/procedureGlove3.jpeg)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
