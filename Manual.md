@@ -9,6 +9,6 @@
 * To start debugging, see 'Development'
 # Note!
 * DON'T PUTT ANY METAL NEAR THE TRANSMITTER!!!
-* Don't take the black savers of the connectors of the sensors. These are designed to make sure the connectors don't break, since this is a very fragile part of the sensor.
-* Don't take the senor out of the press fit by pulling the cable. The cable is fragile as well and the press fit is strong so it will break. Take the sensor out by lifting the part that sicks out up.
-* Be nice to the glove. I sewed it myself so it is not the best sewing and it can break.
+* Don't take the black 3d printed savers of the connectors from the sensors. These are designed to make sure the connectors don't break, since this is a very fragile part of the sensor.
+* Don't take the senor out of the press fit by pulling the cable. The cable is fragile as well and the press fit is strong, so it will break. Take the sensor out by lifting the part that sicks out up.
+* Be nice to the glove. It is manual sewed by other students, so it can take a while to repair it or you have a sewing kit.
