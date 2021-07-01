@@ -1,7 +1,6 @@
 # How to set the device up.
 ## Pictures
-### Software architecture
-![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_images/software%20architecture.png)
+
 * The cable of the sensor should go trough the blocks on top of the glove. This is designed for good cable management. After that put the sensor in the press fit. This can be done before or after you pull on the glove.
 * The velcro strap with a 3d printed chip to it is for the reference sensor. Just put the sensor in the press fit and the velcro strap around the leg right under the knee.
 # How to start the software.
