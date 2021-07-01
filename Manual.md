@@ -24,4 +24,14 @@ right under the knee.
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/procedureGlove3.jpeg)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## CloudCompare models
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/filterPrecision4PC.png)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/tresHold125PC.png)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/referencepoints4PC.png)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Artificial intelligence process
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/Pitch_raw.png)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/Pitch_AICorrection.png)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
