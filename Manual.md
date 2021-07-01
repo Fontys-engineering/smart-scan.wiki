@@ -16,10 +16,12 @@ right under the knee.
 * Don't take the senor out of the press fit by pulling the cable. The cable is fragile as well and the press fit is strong, so it will break. Take the sensor out by lifting the part that sicks out up.
 * Be nice to the glove. It is manual sewed by other students, so it can take a while to repair it or you have a sewing kit.
 # Pictures
-## Procedure
+## Procedure clinician
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/procedureGlove1.jpeg)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/procedureGlove2.jpg)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/procedureGlove3.jpeg)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## CloudCompare models
+## Artificial intelligence process
