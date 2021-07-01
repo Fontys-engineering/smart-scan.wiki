@@ -4,7 +4,7 @@
 * The velcro strap with a 3d printed chip to it is for the reference sensor. Just put the sensor in the press fit and the velcro strap around the leg right under the knee.
 # How to start the software.
 * For the software it is required to use Visual Studio 2019 or Visual Studio Code 2019.
-* Once the environment is running it's necessary to setup a few settings before debugging. 
+* Once the environment is running it's necessary to setup a few settings before debugging, see page 'Development'. 
 * To start the application you can press the 'run' button or F5. The application will boot up, this takes around half a minute.
 * To start developing, see 'Development'
 # Note!
