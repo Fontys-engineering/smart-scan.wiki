@@ -6,7 +6,7 @@
 * For the software it is required to use Visual Studio 2019 or Visual Studio Code 2019.
 * Once the environment is running it's necessary to setup a few settings before debugging, see page 'Development'. 
 * To start the application you can press the 'run' button or F5. The application will boot up, this takes around half a minute.
-* To start developing, see 'Development'
+* To start debugging, see 'Development'
 # Note!
 * DON'T PUTT ANY METAL NEAR THE TRANSMITTER!!!
 * Don't take the black savers of the connectors of the sensors. These are designed to make sure the connectors don't break, since this is a very fragile part of the sensor.
