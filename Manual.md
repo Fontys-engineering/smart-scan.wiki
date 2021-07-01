@@ -26,14 +26,22 @@ right under the knee.
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/procedureGlove3.jpeg)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## CloudCompare models
+Filtering precision = 4 degrees Celsius
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/filterPrecision4PC.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+Outlier treshold = 125 mm
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/tresHold125PC.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+Reference points = 4
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/referencepoints4PC.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+Measurement rate = 255 Hz (highest possible)
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/255hzmodelPC.png)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Artificial intelligence process
+Raw measurement on foot model FP1
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/Pitch_raw.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+Filtered foot model with corrections
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/Pitch_AICorrection.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
