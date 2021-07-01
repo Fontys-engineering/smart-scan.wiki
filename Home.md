@@ -3,7 +3,7 @@
 * The Smart Scan project is a research project lead by Fontys-engineering together with Fontys Paramedische School. 
 * The Smart Scan wiki consists of several pages to use the Smart Scan product. 
 
-# Project information Semester 7 2020-2021 (autumn 2020)
+# Project information Semester 7 2020-2021 - Position sensor focused (autumn 2020)
 ## Background info
 
 For all people in the Netherlands, 57 % experience health issues with the feet, of which the majority can be treated in a paramedic way. The Smart Scan project, initiated by Fontys Paramedische Hogeschool, is a project to facilitate the orthopedist to analyse the shape of the patient’s foot and ankle to fabricate specialized ankle-foot-orteses or custom-made shoes to correct the pose of the foot. The way an orthopedist currently works is rather traditional and depends heavily on the expertise of the orthopedist. The Smart Scan project’s aim is to make the process explicit and validate the implicit knowledge of the expert and renew the measuring process by developing an input device (the Smart Scan) to record and visualize the actions the orthopaedist performs during the process such that the plaster cast can be replaced by a digital representation of the foot’s geometry.
@@ -11,7 +11,7 @@ For all people in the Netherlands, 57 % experience health issues with the feet, 
 
 The Smart Scan Project is divided into multiple work packages, from which the second one will be discussed in this document. Work Package 2 is concerned with gathering positioning information from the Smart Scan Glove and presenting it in the right form to a CAD software (FootMill). 
 
-# Project information Semester 6 2020-2021 (spring 2021)
+# Project information Semester 6 2020-2021 - Data processing focused (spring 2021)
 ## Background info and problem
 
 At present, 20% of all orthopaedic footwear fails to meet the patient’s needs. The footwear is either used too little or not used at all. It is believed that this is a result of the clinician operating in a data-poor environment.
