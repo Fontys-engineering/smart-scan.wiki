@@ -1,5 +1,7 @@
 # Welcome to the Smart Scan wiki!
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/SmartScan_header.png)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 * The Smart Scan project is a research project lead by Fontys-engineering together with Fontys Paramedische School. 
 * The Smart Scan wiki contains of several pages for the use of the Smart Scan product. 
 
