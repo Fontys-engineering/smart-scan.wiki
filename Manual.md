@@ -6,7 +6,7 @@
 right under the knee.
 * The TrakSTAR device should be connected like shown in the pictures below:
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/WhatsApp%20Image%202021-07-02%20at%2009.55.11%20(1)x.jpeg)
-![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/WhatsApp%20Image%202021-07-02%20at%2009.55.11%20x.jpeg)
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/WhatsApp%20Image%202021-07-02%20at%2009.55.11x.jpeg)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/hardware.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
