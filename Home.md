@@ -11,7 +11,7 @@ For the Smart Scan project are several materials and tools being used. This stuf
 * Ascension 3D TrakStar boxxes (x 2)
 * Ascension mid-range transmitter (x 1)
 * NDI sensors (6 working sensors, 2 damaged)
-* Two final gloves (one with 3d printed elastic ribs and one exoskeleton)
+* Two final gloves (one with 3 3d-printed fingers and one with 5 3d-printed fingers)
 * Wooden foot models and prothesis foot models (FP1, FP2, FW1, FW2, FW3, FW4 and FR1, contact: g.lent@fontys.nl) 
 * BNC cable with soldered button (AI purposes)
 * USB cable for Ascension box (x 1, two needed for daisy chain)
