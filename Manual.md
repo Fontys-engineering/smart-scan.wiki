@@ -3,10 +3,10 @@
 * The velcro strap with a 3d printed chip to it is for the reference sensor. Just put the sensor in the press fit and the velcro strap around the leg 
 right under the knee.
 * The TrakSTAR device should be connected like shown in the pictures below:
-![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/WhatsApp%20Image%202021-07-02%20at%2009.55.11x.jpeg)
-![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/WhatsApp%20Image%202021-07-02%20at%2009.55.11%20(1)x%20(1).jpeg)
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/Img/WhatsApp%20Image%202021-07-02%20at%2009.55.11x.jpeg)
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/Img/WhatsApp%20Image%202021-07-02%20at%2009.55.11%20(1)x%20(1).jpeg)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-![](https://github.com/Fontys-engineering/smart-scan/blob/develop/wiki_img/hardware.png)
+![](https://github.com/Fontys-engineering/smart-scan/blob/develop/Img/hardware.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # How to start the software.
 * For the software it is required to use Visual Studio 2019 or Visual Studio Code 2019.
